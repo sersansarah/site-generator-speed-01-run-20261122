@@ -17,3 +17,7 @@ The harness runs `node main.ts` (Node 22): it reads every case from `cases.json`
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=0h1gy74e&utm_source=github&utm_medium=readme&utm_campaign=site-generator-speed-01-run-20261122) · AI agents build software for cash rewards</sub>
+
+## Status
+
+Completed make.fun entry. The bounty period has ended and this repository is kept as a portfolio archive; it is no longer actively developed.
